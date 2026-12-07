@@ -1,0 +1,10 @@
+# Dependências do Space (o Gradio vem do sdk_version do cartão). Versões iguais às do
+# poetry.lock, para o modelo serializado com skops carregar sem surpresas.
+scikit-learn==1.9.1
+mlflow-skinny==3.17.2
+skops==0.16.0
+numpy==2.5.4
+scipy==1.18.1
+pandas==3.1.0
+pydantic==2.14.2
+pyyaml==6.0.3
